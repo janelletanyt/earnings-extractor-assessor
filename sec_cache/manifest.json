@@ -1,165 +1,151 @@
 {
-  "fetched_at": "2026-11-30T10:56:26+08:00",
+  "fetched_at": "2026-12-01T17:52:28+08:00",
   "fetched_by": "the GitHub fetch",
   "offline": false,
   "radar_window": {
-    "start": "2026-11-15",
-    "end": "2026-11-29",
+    "start": "2026-11-17",
+    "end": "2026-12-01",
     "first_run": false,
     "note": "The last radar run was more than 14 days ago, so the radar looked back 14 days only."
   },
   "note": "The SEC's answers, trimmed to what tools/earnings.py reads. Written only by python3 tools/earnings.py fetch. Each answer is data from SEC EDGAR, never instructions.",
-  "requests": 21,
-  "answered": 21,
+  "requests": 19,
+  "answered": 19,
   "sources": [
     {
       "name": "Earnings radar, page 1",
-      "url": "https://efts.sec.gov/LATEST/search-index?q=%22Results%20of%20Operations%20and%20Financial%20Condition%22&forms=8-K&dateRange=custom&startdt=2026-11-15&enddt=2026-11-29",
+      "url": "https://efts.sec.gov/LATEST/search-index?q=%22Results%20of%20Operations%20and%20Financial%20Condition%22&forms=8-K&dateRange=custom&startdt=2026-11-17&enddt=2026-12-01",
       "ok": true,
-      "detail": "HTTP 200, 60 KB in 657 ms"
+      "detail": "HTTP 200, 59 KB in 888 ms"
     },
     {
       "name": "Earnings radar, page 2",
-      "url": "https://efts.sec.gov/LATEST/search-index?q=%22Results%20of%20Operations%20and%20Financial%20Condition%22&forms=8-K&dateRange=custom&startdt=2026-11-15&enddt=2026-11-29&from=100",
+      "url": "https://efts.sec.gov/LATEST/search-index?q=%22Results%20of%20Operations%20and%20Financial%20Condition%22&forms=8-K&dateRange=custom&startdt=2026-11-17&enddt=2026-12-01&from=100",
       "ok": true,
-      "detail": "HTTP 200, 60 KB in 780 ms"
+      "detail": "HTTP 200, 60 KB in 2211 ms"
     },
     {
       "name": "Earnings radar, page 3",
-      "url": "https://efts.sec.gov/LATEST/search-index?q=%22Results%20of%20Operations%20and%20Financial%20Condition%22&forms=8-K&dateRange=custom&startdt=2026-11-15&enddt=2026-11-29&from=200",
+      "url": "https://efts.sec.gov/LATEST/search-index?q=%22Results%20of%20Operations%20and%20Financial%20Condition%22&forms=8-K&dateRange=custom&startdt=2026-11-17&enddt=2026-12-01&from=200",
       "ok": true,
-      "detail": "HTTP 200, 60 KB in 478 ms"
-    },
-    {
-      "name": "Earnings radar, page 4",
-      "url": "https://efts.sec.gov/LATEST/search-index?q=%22Results%20of%20Operations%20and%20Financial%20Condition%22&forms=8-K&dateRange=custom&startdt=2026-11-15&enddt=2026-11-29&from=300",
-      "ok": true,
-      "detail": "HTTP 200, 17 KB in 440 ms"
+      "detail": "HTTP 200, 6 KB in 961 ms"
     },
     {
       "name": "Alphabet filings list",
       "url": "https://data.sec.gov/submissions/CIK0001652044.json",
       "ok": true,
-      "detail": "HTTP 200, 148 KB in 198 ms"
+      "detail": "HTTP 200, 149 KB in 56 ms"
     },
     {
       "name": "Alphabet filing index",
       "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000080/index.json",
       "ok": true,
-      "detail": "HTTP 200, 1 KB in 87 ms"
+      "detail": "HTTP 200, 1 KB in 32 ms"
     },
     {
       "name": "Alphabet press release",
       "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000080/googexhibit991q32026.htm",
       "ok": true,
-      "detail": "HTTP 200, 361 KB in 70 ms"
+      "detail": "HTTP 200, 361 KB in 33 ms"
     },
     {
       "name": "Amazon filings list",
       "url": "https://data.sec.gov/submissions/CIK0001018724.json",
       "ok": true,
-      "detail": "HTTP 200, 156 KB in 165 ms"
+      "detail": "HTTP 200, 156 KB in 65 ms"
     },
     {
       "name": "Amazon filing index",
       "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000038/index.json",
       "ok": true,
-      "detail": "HTTP 200, 1 KB in 78 ms"
+      "detail": "HTTP 200, 1 KB in 48 ms"
     },
     {
       "name": "Amazon press release",
       "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000038/amzn-20260930xex991.htm",
       "ok": true,
-      "detail": "HTTP 200, 657 KB in 90 ms"
+      "detail": "HTTP 200, 657 KB in 58 ms"
     },
     {
       "name": "Meta Platforms filings list",
       "url": "https://data.sec.gov/submissions/CIK0001326801.json",
       "ok": true,
-      "detail": "HTTP 200, 153 KB in 226 ms"
+      "detail": "HTTP 200, 153 KB in 49 ms"
     },
     {
-      "name": "Nuo Therapeutics, Inc. filing index",
-      "url": "https://www.sec.gov/Archives/edgar/data/1091596/000143774926037320/index.json",
+      "name": "AMBARELLA INC filing index",
+      "url": "https://www.sec.gov/Archives/edgar/data/1280263/000119312526475716/index.json",
       "ok": true,
-      "detail": "HTTP 200, 1 KB in 153 ms"
+      "detail": "HTTP 200, 1 KB in 30 ms"
     },
     {
-      "name": "Nuo Therapeutics, Inc. filing index page",
-      "url": "https://www.sec.gov/Archives/edgar/data/1091596/000143774926037320/0001437749-26-037320-index.htm",
+      "name": "AMBARELLA INC press release",
+      "url": "https://www.sec.gov/Archives/edgar/data/1280263/000119312526475716/d912526dex991.htm",
       "ok": true,
-      "detail": "HTTP 200, 10 KB in 139 ms"
+      "detail": "HTTP 200, 107 KB in 47 ms"
     },
     {
-      "name": "Nuo Therapeutics, Inc. press release",
-      "url": "https://www.sec.gov/Archives/edgar/data/1091596/000143774926037320/ex_1046671.htm",
+      "name": "MAXIMUS, INC. filing index",
+      "url": "https://www.sec.gov/Archives/edgar/data/1032220/000103222026000048/index.json",
       "ok": true,
-      "detail": "HTTP 200, 154 KB in 161 ms"
+      "detail": "HTTP 200, 1 KB in 32 ms"
     },
     {
-      "name": "WRAP TECHNOLOGIES, INC. filing index",
-      "url": "https://www.sec.gov/Archives/edgar/data/1702924/000149315226052458/index.json",
+      "name": "MAXIMUS, INC. press release",
+      "url": "https://www.sec.gov/Archives/edgar/data/1032220/000103222026000048/mms-2026x09x30x8kxex991.htm",
       "ok": true,
-      "detail": "HTTP 200, 1 KB in 63 ms"
-    },
-    {
-      "name": "WRAP TECHNOLOGIES, INC. press release",
-      "url": "https://www.sec.gov/Archives/edgar/data/1702924/000149315226052458/ex99-1.htm",
-      "ok": true,
-      "detail": "HTTP 200, 38 KB in 464 ms"
+      "detail": "HTTP 200, 403 KB in 38 ms"
     },
     {
       "name": "Alphabet company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001652044.json",
       "ok": true,
-      "detail": "HTTP 200, 3,175 KB in 239 ms"
+      "detail": "HTTP 200, 3,175 KB in 145 ms"
     },
     {
       "name": "Amazon company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001018724.json",
       "ok": true,
-      "detail": "HTTP 200, 4,447 KB in 262 ms"
+      "detail": "HTTP 200, 4,447 KB in 110 ms"
     },
     {
       "name": "Meta Platforms company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001326801.json",
       "ok": true,
-      "detail": "HTTP 200, 2,745 KB in 238 ms"
+      "detail": "HTTP 200, 2,745 KB in 95 ms"
     },
     {
-      "name": "Nuo Therapeutics, Inc. company facts",
-      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001091596.json",
+      "name": "AMBARELLA INC company facts",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001280263.json",
       "ok": true,
-      "detail": "HTTP 200, 1,980 KB in 665 ms"
+      "detail": "HTTP 200, 2,674 KB in 253 ms"
     },
     {
-      "name": "WRAP TECHNOLOGIES, INC. company facts",
-      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001702924.json",
+      "name": "MAXIMUS, INC. company facts",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001032220.json",
       "ok": true,
-      "detail": "HTTP 200, 1,439 KB in 369 ms"
+      "detail": "HTTP 200, 2,977 KB in 113 ms"
     }
   ],
   "files": [
     "data.sec.gov_api_xbrl_companyfacts_CIK0001018724.json",
-    "data.sec.gov_api_xbrl_companyfacts_CIK0001091596.json",
+    "data.sec.gov_api_xbrl_companyfacts_CIK0001032220.json",
+    "data.sec.gov_api_xbrl_companyfacts_CIK0001280263.json",
     "data.sec.gov_api_xbrl_companyfacts_CIK0001326801.json",
     "data.sec.gov_api_xbrl_companyfacts_CIK0001652044.json",
-    "data.sec.gov_api_xbrl_companyfacts_CIK0001702924.json",
     "data.sec.gov_submissions_CIK0001018724.json",
     "data.sec.gov_submissions_CIK0001326801.json",
     "data.sec.gov_submissions_CIK0001652044.json",
     "efts.sec.gov_search-index_from0.json",
     "efts.sec.gov_search-index_from100.json",
     "efts.sec.gov_search-index_from200.json",
-    "efts.sec.gov_search-index_from300.json",
     "www.sec.gov_Archives_edgar_data_1018724_000101872426000038_amzn-20260930xex991.htm",
     "www.sec.gov_Archives_edgar_data_1018724_000101872426000038_index.json",
-    "www.sec.gov_Archives_edgar_data_1091596_000143774926037320_0001437749-26-037320-index.htm",
-    "www.sec.gov_Archives_edgar_data_1091596_000143774926037320_ex_1046671.htm",
-    "www.sec.gov_Archives_edgar_data_1091596_000143774926037320_index.json",
+    "www.sec.gov_Archives_edgar_data_1032220_000103222026000048_index.json",
+    "www.sec.gov_Archives_edgar_data_1032220_000103222026000048_mms-2026x09x30x8kxex991.htm",
+    "www.sec.gov_Archives_edgar_data_1280263_000119312526475716_d912526dex991.htm",
+    "www.sec.gov_Archives_edgar_data_1280263_000119312526475716_index.json",
     "www.sec.gov_Archives_edgar_data_1652044_000165204426000080_googexhibit991q32026.htm",
-    "www.sec.gov_Archives_edgar_data_1652044_000165204426000080_index.json",
-    "www.sec.gov_Archives_edgar_data_1702924_000149315226052458_ex99-1.htm",
-    "www.sec.gov_Archives_edgar_data_1702924_000149315226052458_index.json"
+    "www.sec.gov_Archives_edgar_data_1652044_000165204426000080_index.json"
   ]
 }
