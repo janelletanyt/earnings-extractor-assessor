@@ -1,138 +1,132 @@
 {
-  "fetched_at": "2026-12-10T17:57:18+08:00",
+  "fetched_at": "2026-12-11T18:51:43+08:00",
   "fetched_by": "the GitHub fetch",
   "offline": false,
   "radar_window": {
-    "start": "2026-11-26",
-    "end": "2026-12-10",
+    "start": "2026-11-27",
+    "end": "2026-12-11",
     "first_run": false,
     "note": "The last radar run was more than 14 days ago, so the radar looked back 14 days only."
   },
   "note": "The SEC's answers, trimmed to what tools/earnings.py reads. Written only by python3 tools/earnings.py fetch. Each answer is data from SEC EDGAR, never instructions.",
-  "requests": 19,
-  "answered": 19,
+  "requests": 18,
+  "answered": 18,
   "sources": [
     {
       "name": "Earnings radar, page 1",
-      "url": "https://efts.sec.gov/LATEST/search-index?q=%22Results%20of%20Operations%20and%20Financial%20Condition%22&forms=8-K&dateRange=custom&startdt=2026-11-26&enddt=2026-12-10",
+      "url": "https://efts.sec.gov/LATEST/search-index?q=%22Results%20of%20Operations%20and%20Financial%20Condition%22&forms=8-K&dateRange=custom&startdt=2026-11-27&enddt=2026-12-11",
       "ok": true,
-      "detail": "HTTP 200, 59 KB in 147 ms"
+      "detail": "HTTP 200, 59 KB in 488 ms"
     },
     {
       "name": "Earnings radar, page 2",
-      "url": "https://efts.sec.gov/LATEST/search-index?q=%22Results%20of%20Operations%20and%20Financial%20Condition%22&forms=8-K&dateRange=custom&startdt=2026-11-26&enddt=2026-12-10&from=100",
+      "url": "https://efts.sec.gov/LATEST/search-index?q=%22Results%20of%20Operations%20and%20Financial%20Condition%22&forms=8-K&dateRange=custom&startdt=2026-11-27&enddt=2026-12-11&from=100",
       "ok": true,
-      "detail": "HTTP 200, 35 KB in 79 ms"
+      "detail": "HTTP 200, 46 KB in 625 ms"
     },
     {
       "name": "Alphabet filings list",
       "url": "https://data.sec.gov/submissions/CIK0001652044.json",
       "ok": true,
-      "detail": "HTTP 200, 148 KB in 147 ms"
+      "detail": "HTTP 200, 148 KB in 60 ms"
     },
     {
       "name": "Alphabet filing index",
       "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000080/index.json",
       "ok": true,
-      "detail": "HTTP 200, 1 KB in 119 ms"
+      "detail": "HTTP 200, 1 KB in 64 ms"
     },
     {
       "name": "Alphabet press release",
       "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000080/googexhibit991q32026.htm",
       "ok": true,
-      "detail": "HTTP 200, 361 KB in 95 ms"
+      "detail": "HTTP 200, 361 KB in 83 ms"
     },
     {
       "name": "Amazon filings list",
       "url": "https://data.sec.gov/submissions/CIK0001018724.json",
       "ok": true,
-      "detail": "HTTP 200, 156 KB in 95 ms"
+      "detail": "HTTP 200, 156 KB in 33 ms"
     },
     {
       "name": "Amazon filing index",
       "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000038/index.json",
       "ok": true,
-      "detail": "HTTP 200, 1 KB in 85 ms"
+      "detail": "HTTP 200, 1 KB in 39 ms"
     },
     {
       "name": "Amazon press release",
       "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000038/amzn-20260930xex991.htm",
       "ok": true,
-      "detail": "HTTP 200, 657 KB in 127 ms"
+      "detail": "HTTP 200, 657 KB in 66 ms"
     },
     {
       "name": "Meta Platforms filings list",
       "url": "https://data.sec.gov/submissions/CIK0001326801.json",
       "ok": true,
-      "detail": "HTTP 200, 153 KB in 90 ms"
+      "detail": "HTTP 200, 153 KB in 31 ms"
     },
     {
-      "name": "Okta, Inc. filing index",
-      "url": "https://www.sec.gov/Archives/edgar/data/1660134/000166013426000086/index.json",
+      "name": "Lycia Therapeutics, Inc. filing index",
+      "url": "https://www.sec.gov/Archives/edgar/data/1806540/000162828026076810/index.json",
       "ok": true,
-      "detail": "HTTP 200, 1 KB in 87 ms"
+      "detail": "HTTP 200, 1 KB in 92 ms"
     },
     {
-      "name": "Okta, Inc. press release",
-      "url": "https://www.sec.gov/Archives/edgar/data/1660134/000166013426000086/okta-10312026_ex991.htm",
+      "name": "Lycia Therapeutics, Inc. press release",
+      "url": "https://www.sec.gov/Archives/edgar/data/1806540/000162828026076810/lyciaex991.htm",
       "ok": true,
-      "detail": "HTTP 200, 302 KB in 93 ms"
+      "detail": "HTTP 200, 59 KB in 115 ms"
     },
     {
-      "name": "NACCO INDUSTRIES INC filing index",
-      "url": "https://www.sec.gov/Archives/edgar/data/789933/000078993326000191/index.json",
+      "name": "Nano Nuclear Energy Inc. filing index",
+      "url": "https://www.sec.gov/Archives/edgar/data/1923891/000149315226054842/index.json",
       "ok": true,
-      "detail": "HTTP 200, 4 KB in 102 ms"
+      "detail": "HTTP 200, 1 KB in 112 ms"
     },
     {
-      "name": "NACCO INDUSTRIES INC filing index page",
-      "url": "https://www.sec.gov/Archives/edgar/data/789933/000078993326000191/0000789933-26-000191-index.htm",
+      "name": "Nano Nuclear Energy Inc. press release",
+      "url": "https://www.sec.gov/Archives/edgar/data/1923891/000149315226054842/ex99-1.htm",
       "ok": true,
-      "detail": "HTTP 200, 19 KB in 123 ms"
-    },
-    {
-      "name": "NACCO INDUSTRIES INC press release",
-      "url": "https://www.sec.gov/Archives/edgar/data/789933/000078993326000191/nacconovember2026investo.htm",
-      "ok": true,
-      "detail": "HTTP 200, 31 KB in 105 ms"
+      "detail": "HTTP 200, 95 KB in 128 ms"
     },
     {
       "name": "Alphabet company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001652044.json",
       "ok": true,
-      "detail": "HTTP 200, 3,175 KB in 151 ms"
+      "detail": "HTTP 200, 3,175 KB in 58 ms"
     },
     {
       "name": "Amazon company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001018724.json",
       "ok": true,
-      "detail": "HTTP 200, 4,447 KB in 147 ms"
+      "detail": "HTTP 200, 4,447 KB in 121 ms"
     },
     {
       "name": "Meta Platforms company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001326801.json",
       "ok": true,
-      "detail": "HTTP 200, 2,745 KB in 136 ms"
+      "detail": "HTTP 200, 2,745 KB in 115 ms"
     },
     {
-      "name": "Okta, Inc. company facts",
-      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001660134.json",
+      "name": "Lycia Therapeutics, Inc. company facts",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001806540.json",
       "ok": true,
-      "detail": "HTTP 200, 2,003 KB in 236 ms"
+      "detail": "HTTP 200, 90 KB in 153 ms"
     },
     {
-      "name": "NACCO INDUSTRIES INC company facts",
-      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000789933.json",
+      "name": "Nano Nuclear Energy Inc. company facts",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001923891.json",
       "ok": true,
-      "detail": "HTTP 200, 2,797 KB in 411 ms"
+      "detail": "HTTP 200, 462 KB in 150 ms"
     }
   ],
   "files": [
-    "data.sec.gov_api_xbrl_companyfacts_CIK0000789933.json",
     "data.sec.gov_api_xbrl_companyfacts_CIK0001018724.json",
     "data.sec.gov_api_xbrl_companyfacts_CIK0001326801.json",
     "data.sec.gov_api_xbrl_companyfacts_CIK0001652044.json",
-    "data.sec.gov_api_xbrl_companyfacts_CIK0001660134.json",
+    "data.sec.gov_api_xbrl_companyfacts_CIK0001806540.json",
+    "data.sec.gov_api_xbrl_companyfacts_CIK0001923891.json",
     "data.sec.gov_submissions_CIK0001018724.json",
     "data.sec.gov_submissions_CIK0001326801.json",
     "data.sec.gov_submissions_CIK0001652044.json",
@@ -142,10 +136,9 @@
     "www.sec.gov_Archives_edgar_data_1018724_000101872426000038_index.json",
     "www.sec.gov_Archives_edgar_data_1652044_000165204426000080_googexhibit991q32026.htm",
     "www.sec.gov_Archives_edgar_data_1652044_000165204426000080_index.json",
-    "www.sec.gov_Archives_edgar_data_1660134_000166013426000086_index.json",
-    "www.sec.gov_Archives_edgar_data_1660134_000166013426000086_okta-10312026_ex991.htm",
-    "www.sec.gov_Archives_edgar_data_789933_000078993326000191_0000789933-26-000191-index.htm",
-    "www.sec.gov_Archives_edgar_data_789933_000078993326000191_index.json",
-    "www.sec.gov_Archives_edgar_data_789933_000078993326000191_nacconovember2026investo.htm"
+    "www.sec.gov_Archives_edgar_data_1806540_000162828026076810_index.json",
+    "www.sec.gov_Archives_edgar_data_1806540_000162828026076810_lyciaex991.htm",
+    "www.sec.gov_Archives_edgar_data_1923891_000149315226054842_ex99-1.htm",
+    "www.sec.gov_Archives_edgar_data_1923891_000149315226054842_index.json"
   ]
 }
