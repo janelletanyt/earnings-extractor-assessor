@@ -1,10 +1,10 @@
 {
-  "fetched_at": "2026-12-13T17:17:06+08:00",
+  "fetched_at": "2026-12-14T17:27:58+08:00",
   "fetched_by": "the GitHub fetch",
   "offline": false,
   "radar_window": {
-    "start": "2026-11-29",
-    "end": "2026-12-13",
+    "start": "2026-11-30",
+    "end": "2026-12-14",
     "first_run": false,
     "note": "The last radar run was more than 14 days ago, so the radar looked back 14 days only."
   },
@@ -14,131 +14,131 @@
   "sources": [
     {
       "name": "Earnings radar, page 1",
-      "url": "https://efts.sec.gov/LATEST/search-index?q=%22Results%20of%20Operations%20and%20Financial%20Condition%22&forms=8-K&dateRange=custom&startdt=2026-11-29&enddt=2026-12-13",
+      "url": "https://efts.sec.gov/LATEST/search-index?q=%22Results%20of%20Operations%20and%20Financial%20Condition%22&forms=8-K&dateRange=custom&startdt=2026-11-30&enddt=2026-12-14",
       "ok": true,
-      "detail": "HTTP 200, 59 KB in 134 ms"
+      "detail": "HTTP 200, 59 KB in 90 ms"
     },
     {
       "name": "Earnings radar, page 2",
-      "url": "https://efts.sec.gov/LATEST/search-index?q=%22Results%20of%20Operations%20and%20Financial%20Condition%22&forms=8-K&dateRange=custom&startdt=2026-11-29&enddt=2026-12-13&from=100",
+      "url": "https://efts.sec.gov/LATEST/search-index?q=%22Results%20of%20Operations%20and%20Financial%20Condition%22&forms=8-K&dateRange=custom&startdt=2026-11-30&enddt=2026-12-14&from=100",
       "ok": true,
-      "detail": "HTTP 200, 49 KB in 81 ms"
+      "detail": "HTTP 200, 49 KB in 64 ms"
     },
     {
       "name": "Alphabet filings list",
       "url": "https://data.sec.gov/submissions/CIK0001652044.json",
       "ok": true,
-      "detail": "HTTP 200, 148 KB in 76 ms"
+      "detail": "HTTP 200, 148 KB in 38 ms"
     },
     {
       "name": "Alphabet filing index",
       "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000080/index.json",
       "ok": true,
-      "detail": "HTTP 200, 1 KB in 78 ms"
+      "detail": "HTTP 200, 1 KB in 64 ms"
     },
     {
       "name": "Alphabet press release",
       "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000080/googexhibit991q32026.htm",
       "ok": true,
-      "detail": "HTTP 200, 361 KB in 79 ms"
+      "detail": "HTTP 200, 361 KB in 57 ms"
     },
     {
       "name": "Amazon filings list",
       "url": "https://data.sec.gov/submissions/CIK0001018724.json",
       "ok": true,
-      "detail": "HTTP 200, 156 KB in 51 ms"
+      "detail": "HTTP 200, 156 KB in 64 ms"
     },
     {
       "name": "Amazon filing index",
       "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000038/index.json",
       "ok": true,
-      "detail": "HTTP 200, 1 KB in 530 ms"
+      "detail": "HTTP 200, 1 KB in 45 ms"
     },
     {
       "name": "Amazon press release",
       "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000038/amzn-20260930xex991.htm",
       "ok": true,
-      "detail": "HTTP 200, 657 KB in 91 ms"
+      "detail": "HTTP 200, 657 KB in 73 ms"
     },
     {
       "name": "Meta Platforms filings list",
       "url": "https://data.sec.gov/submissions/CIK0001326801.json",
       "ok": true,
-      "detail": "HTTP 200, 153 KB in 46 ms"
+      "detail": "HTTP 200, 153 KB in 42 ms"
     },
     {
-      "name": "VIRCO MFG CORPORATION filing index",
-      "url": "https://www.sec.gov/Archives/edgar/data/751365/000162828026077670/index.json",
+      "name": "CAMPBELL'S Co filing index",
+      "url": "https://www.sec.gov/Archives/edgar/data/16732/000001673226000040/index.json",
       "ok": true,
-      "detail": "HTTP 200, 1 KB in 132 ms"
+      "detail": "HTTP 200, 1 KB in 54 ms"
     },
     {
-      "name": "VIRCO MFG CORPORATION press release",
-      "url": "https://www.sec.gov/Archives/edgar/data/751365/000162828026077670/exhibit991q310312026pressr.htm",
+      "name": "CAMPBELL'S Co press release",
+      "url": "https://www.sec.gov/Archives/edgar/data/16732/000001673226000040/exhibit991-q12027.htm",
       "ok": true,
-      "detail": "HTTP 200, 118 KB in 328 ms"
+      "detail": "HTTP 200, 551 KB in 107 ms"
     },
     {
-      "name": "Lycia Therapeutics, Inc. filing index",
-      "url": "https://www.sec.gov/Archives/edgar/data/1806540/000162828026076810/index.json",
+      "name": "ARGAN INC filing index",
+      "url": "https://www.sec.gov/Archives/edgar/data/100591/000110465926134320/index.json",
       "ok": true,
-      "detail": "HTTP 200, 1 KB in 200 ms"
+      "detail": "HTTP 200, 1 KB in 839 ms"
     },
     {
-      "name": "Lycia Therapeutics, Inc. press release",
-      "url": "https://www.sec.gov/Archives/edgar/data/1806540/000162828026076810/lyciaex991.htm",
+      "name": "ARGAN INC press release",
+      "url": "https://www.sec.gov/Archives/edgar/data/100591/000110465926134320/agx-ex99d1.htm",
       "ok": true,
-      "detail": "HTTP 200, 59 KB in 133 ms"
+      "detail": "HTTP 200, 303 KB in 110 ms"
     },
     {
       "name": "Alphabet company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001652044.json",
       "ok": true,
-      "detail": "HTTP 200, 3,175 KB in 87 ms"
+      "detail": "HTTP 200, 3,175 KB in 77 ms"
     },
     {
       "name": "Amazon company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001018724.json",
       "ok": true,
-      "detail": "HTTP 200, 4,447 KB in 83 ms"
+      "detail": "HTTP 200, 4,447 KB in 100 ms"
     },
     {
       "name": "Meta Platforms company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001326801.json",
       "ok": true,
-      "detail": "HTTP 200, 2,745 KB in 81 ms"
+      "detail": "HTTP 200, 2,745 KB in 70 ms"
     },
     {
-      "name": "VIRCO MFG CORPORATION company facts",
-      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000751365.json",
+      "name": "CAMPBELL'S Co company facts",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000016732.json",
       "ok": true,
-      "detail": "HTTP 200, 2,660 KB in 74 ms"
+      "detail": "HTTP 200, 4,696 KB in 79 ms"
     },
     {
-      "name": "Lycia Therapeutics, Inc. company facts",
-      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001806540.json",
+      "name": "ARGAN INC company facts",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000100591.json",
       "ok": true,
-      "detail": "HTTP 200, 90 KB in 221 ms"
+      "detail": "HTTP 200, 2,742 KB in 137 ms"
     }
   ],
   "files": [
-    "data.sec.gov_api_xbrl_companyfacts_CIK0000751365.json",
+    "data.sec.gov_api_xbrl_companyfacts_CIK0000016732.json",
+    "data.sec.gov_api_xbrl_companyfacts_CIK0000100591.json",
     "data.sec.gov_api_xbrl_companyfacts_CIK0001018724.json",
     "data.sec.gov_api_xbrl_companyfacts_CIK0001326801.json",
     "data.sec.gov_api_xbrl_companyfacts_CIK0001652044.json",
-    "data.sec.gov_api_xbrl_companyfacts_CIK0001806540.json",
     "data.sec.gov_submissions_CIK0001018724.json",
     "data.sec.gov_submissions_CIK0001326801.json",
     "data.sec.gov_submissions_CIK0001652044.json",
     "efts.sec.gov_search-index_from0.json",
     "efts.sec.gov_search-index_from100.json",
+    "www.sec.gov_Archives_edgar_data_100591_000110465926134320_agx-ex99d1.htm",
+    "www.sec.gov_Archives_edgar_data_100591_000110465926134320_index.json",
     "www.sec.gov_Archives_edgar_data_1018724_000101872426000038_amzn-20260930xex991.htm",
     "www.sec.gov_Archives_edgar_data_1018724_000101872426000038_index.json",
     "www.sec.gov_Archives_edgar_data_1652044_000165204426000080_googexhibit991q32026.htm",
     "www.sec.gov_Archives_edgar_data_1652044_000165204426000080_index.json",
-    "www.sec.gov_Archives_edgar_data_1806540_000162828026076810_index.json",
-    "www.sec.gov_Archives_edgar_data_1806540_000162828026076810_lyciaex991.htm",
-    "www.sec.gov_Archives_edgar_data_751365_000162828026077670_exhibit991q310312026pressr.htm",
-    "www.sec.gov_Archives_edgar_data_751365_000162828026077670_index.json"
+    "www.sec.gov_Archives_edgar_data_16732_000001673226000040_exhibit991-q12027.htm",
+    "www.sec.gov_Archives_edgar_data_16732_000001673226000040_index.json"
   ]
 }
