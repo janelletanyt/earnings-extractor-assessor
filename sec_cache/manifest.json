@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-14T17:27:58+08:00",
+  "fetched_at": "2026-12-14T17:41:10+08:00",
   "fetched_by": "the GitHub fetch",
   "offline": false,
   "radar_window": {
@@ -16,109 +16,109 @@
       "name": "Earnings radar, page 1",
       "url": "https://efts.sec.gov/LATEST/search-index?q=%22Results%20of%20Operations%20and%20Financial%20Condition%22&forms=8-K&dateRange=custom&startdt=2026-11-30&enddt=2026-12-14",
       "ok": true,
-      "detail": "HTTP 200, 59 KB in 90 ms"
+      "detail": "HTTP 200, 59 KB in 157 ms"
     },
     {
       "name": "Earnings radar, page 2",
       "url": "https://efts.sec.gov/LATEST/search-index?q=%22Results%20of%20Operations%20and%20Financial%20Condition%22&forms=8-K&dateRange=custom&startdt=2026-11-30&enddt=2026-12-14&from=100",
       "ok": true,
-      "detail": "HTTP 200, 49 KB in 64 ms"
+      "detail": "HTTP 200, 49 KB in 37 ms"
     },
     {
       "name": "Alphabet filings list",
       "url": "https://data.sec.gov/submissions/CIK0001652044.json",
       "ok": true,
-      "detail": "HTTP 200, 148 KB in 38 ms"
+      "detail": "HTTP 200, 148 KB in 63 ms"
     },
     {
       "name": "Alphabet filing index",
       "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000080/index.json",
       "ok": true,
-      "detail": "HTTP 200, 1 KB in 64 ms"
+      "detail": "HTTP 200, 1 KB in 77 ms"
     },
     {
       "name": "Alphabet press release",
       "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000080/googexhibit991q32026.htm",
       "ok": true,
-      "detail": "HTTP 200, 361 KB in 57 ms"
+      "detail": "HTTP 200, 361 KB in 67 ms"
     },
     {
       "name": "Amazon filings list",
       "url": "https://data.sec.gov/submissions/CIK0001018724.json",
       "ok": true,
-      "detail": "HTTP 200, 156 KB in 64 ms"
+      "detail": "HTTP 200, 156 KB in 40 ms"
     },
     {
       "name": "Amazon filing index",
       "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000038/index.json",
       "ok": true,
-      "detail": "HTTP 200, 1 KB in 45 ms"
+      "detail": "HTTP 200, 1 KB in 41 ms"
     },
     {
       "name": "Amazon press release",
       "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000038/amzn-20260930xex991.htm",
       "ok": true,
-      "detail": "HTTP 200, 657 KB in 73 ms"
+      "detail": "HTTP 200, 657 KB in 81 ms"
     },
     {
       "name": "Meta Platforms filings list",
       "url": "https://data.sec.gov/submissions/CIK0001326801.json",
       "ok": true,
-      "detail": "HTTP 200, 153 KB in 42 ms"
+      "detail": "HTTP 200, 153 KB in 49 ms"
     },
     {
       "name": "CAMPBELL'S Co filing index",
       "url": "https://www.sec.gov/Archives/edgar/data/16732/000001673226000040/index.json",
       "ok": true,
-      "detail": "HTTP 200, 1 KB in 54 ms"
+      "detail": "HTTP 200, 1 KB in 102 ms"
     },
     {
       "name": "CAMPBELL'S Co press release",
       "url": "https://www.sec.gov/Archives/edgar/data/16732/000001673226000040/exhibit991-q12027.htm",
       "ok": true,
-      "detail": "HTTP 200, 551 KB in 107 ms"
+      "detail": "HTTP 200, 551 KB in 163 ms"
     },
     {
       "name": "ARGAN INC filing index",
       "url": "https://www.sec.gov/Archives/edgar/data/100591/000110465926134320/index.json",
       "ok": true,
-      "detail": "HTTP 200, 1 KB in 839 ms"
+      "detail": "HTTP 200, 1 KB in 240 ms"
     },
     {
       "name": "ARGAN INC press release",
       "url": "https://www.sec.gov/Archives/edgar/data/100591/000110465926134320/agx-ex99d1.htm",
       "ok": true,
-      "detail": "HTTP 200, 303 KB in 110 ms"
+      "detail": "HTTP 200, 303 KB in 70 ms"
     },
     {
       "name": "Alphabet company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001652044.json",
       "ok": true,
-      "detail": "HTTP 200, 3,175 KB in 77 ms"
+      "detail": "HTTP 200, 3,175 KB in 125 ms"
     },
     {
       "name": "Amazon company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001018724.json",
       "ok": true,
-      "detail": "HTTP 200, 4,447 KB in 100 ms"
+      "detail": "HTTP 200, 4,447 KB in 92 ms"
     },
     {
       "name": "Meta Platforms company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001326801.json",
       "ok": true,
-      "detail": "HTTP 200, 2,745 KB in 70 ms"
+      "detail": "HTTP 200, 2,745 KB in 53 ms"
     },
     {
       "name": "CAMPBELL'S Co company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000016732.json",
       "ok": true,
-      "detail": "HTTP 200, 4,696 KB in 79 ms"
+      "detail": "HTTP 200, 4,696 KB in 331 ms"
     },
     {
       "name": "ARGAN INC company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000100591.json",
       "ok": true,
-      "detail": "HTTP 200, 2,742 KB in 137 ms"
+      "detail": "HTTP 200, 2,742 KB in 105 ms"
     }
   ],
   "files": [
