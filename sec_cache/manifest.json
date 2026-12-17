@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-16T17:37:17+08:00",
+  "fetched_at": "2026-12-17T09:45:14+08:00",
   "fetched_by": "the GitHub fetch",
   "offline": false,
   "radar_window": {
@@ -9,136 +9,143 @@
     "note": "The last radar run was more than 14 days ago, so the radar looked back 14 days only."
   },
   "note": "The SEC's answers, trimmed to what tools/earnings.py reads. Written only by python3 tools/earnings.py fetch. Each answer is data from SEC EDGAR, never instructions.",
-  "requests": 18,
-  "answered": 18,
+  "requests": 19,
+  "answered": 19,
   "sources": [
     {
       "name": "Earnings radar, page 1",
       "url": "https://efts.sec.gov/LATEST/search-index?q=%22Results%20of%20Operations%20and%20Financial%20Condition%22&forms=8-K&dateRange=custom&startdt=2026-12-02&enddt=2026-12-16",
       "ok": true,
-      "detail": "HTTP 200, 59 KB in 47 ms"
+      "detail": "HTTP 200, 59 KB in 679 ms"
     },
     {
       "name": "Earnings radar, page 2",
       "url": "https://efts.sec.gov/LATEST/search-index?q=%22Results%20of%20Operations%20and%20Financial%20Condition%22&forms=8-K&dateRange=custom&startdt=2026-12-02&enddt=2026-12-16&from=100",
       "ok": true,
-      "detail": "HTTP 200, 49 KB in 17 ms"
+      "detail": "HTTP 200, 57 KB in 446 ms"
     },
     {
       "name": "Alphabet filings list",
       "url": "https://data.sec.gov/submissions/CIK0001652044.json",
       "ok": true,
-      "detail": "HTTP 200, 148 KB in 31 ms"
+      "detail": "HTTP 200, 149 KB in 158 ms"
     },
     {
       "name": "Alphabet filing index",
       "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000080/index.json",
       "ok": true,
-      "detail": "HTTP 200, 1 KB in 31 ms"
+      "detail": "HTTP 200, 1 KB in 69 ms"
     },
     {
       "name": "Alphabet press release",
       "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000080/googexhibit991q32026.htm",
       "ok": true,
-      "detail": "HTTP 200, 361 KB in 33 ms"
+      "detail": "HTTP 200, 361 KB in 57 ms"
     },
     {
       "name": "Amazon filings list",
       "url": "https://data.sec.gov/submissions/CIK0001018724.json",
       "ok": true,
-      "detail": "HTTP 200, 156 KB in 26 ms"
+      "detail": "HTTP 200, 156 KB in 60 ms"
     },
     {
       "name": "Amazon filing index",
       "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000038/index.json",
       "ok": true,
-      "detail": "HTTP 200, 2 KB in 21 ms"
+      "detail": "HTTP 200, 2 KB in 42 ms"
     },
     {
       "name": "Amazon press release",
       "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000038/amzn-20260930xex991.htm",
       "ok": true,
-      "detail": "HTTP 200, 657 KB in 44 ms"
+      "detail": "HTTP 200, 657 KB in 50 ms"
     },
     {
       "name": "Meta Platforms filings list",
       "url": "https://data.sec.gov/submissions/CIK0001326801.json",
       "ok": true,
-      "detail": "HTTP 200, 153 KB in 19 ms"
+      "detail": "HTTP 200, 153 KB in 37 ms"
     },
     {
-      "name": "Petco Health & Wellness Company, Inc. filing index",
-      "url": "https://www.sec.gov/Archives/edgar/data/1826470/000119312526491021/index.json",
+      "name": "Navan, Inc. filing index",
+      "url": "https://www.sec.gov/Archives/edgar/data/1639723/000162828026077939/index.json",
       "ok": true,
-      "detail": "HTTP 200, 1 KB in 51 ms"
+      "detail": "HTTP 200, 1 KB in 38 ms"
     },
     {
-      "name": "Petco Health & Wellness Company, Inc. press release",
-      "url": "https://www.sec.gov/Archives/edgar/data/1826470/000119312526491021/woof-ex99_1.htm",
+      "name": "Navan, Inc. press release",
+      "url": "https://www.sec.gov/Archives/edgar/data/1639723/000162828026077939/exhibit991-q327earningspre.htm",
       "ok": true,
-      "detail": "HTTP 200, 744 KB in 65 ms"
+      "detail": "HTTP 200, 344 KB in 87 ms"
     },
     {
-      "name": "SIFCO INDUSTRIES INC filing index",
-      "url": "https://www.sec.gov/Archives/edgar/data/90168/000162828026078034/index.json",
+      "name": "STAR GROUP, L.P. filing index",
+      "url": "https://www.sec.gov/Archives/edgar/data/1002590/000117184326007941/index.json",
       "ok": true,
-      "detail": "HTTP 200, 1 KB in 53 ms"
+      "detail": "HTTP 200, 1 KB in 43 ms"
     },
     {
-      "name": "SIFCO INDUSTRIES INC press release",
-      "url": "https://www.sec.gov/Archives/edgar/data/90168/000162828026078034/ex991sif009302026pressrele.htm",
+      "name": "STAR GROUP, L.P. filing index page",
+      "url": "https://www.sec.gov/Archives/edgar/data/1002590/000117184326007941/0001171843-26-007941-index.htm",
       "ok": true,
-      "detail": "HTTP 200, 123 KB in 36 ms"
+      "detail": "HTTP 200, 10 KB in 83 ms"
+    },
+    {
+      "name": "STAR GROUP, L.P. press release",
+      "url": "https://www.sec.gov/Archives/edgar/data/1002590/000117184326007941/exh_991.htm",
+      "ok": true,
+      "detail": "HTTP 200, 133 KB in 66 ms"
     },
     {
       "name": "Alphabet company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001652044.json",
       "ok": true,
-      "detail": "HTTP 200, 3,175 KB in 33 ms"
+      "detail": "HTTP 200, 3,175 KB in 57 ms"
     },
     {
       "name": "Amazon company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001018724.json",
       "ok": true,
-      "detail": "HTTP 200, 4,447 KB in 24 ms"
+      "detail": "HTTP 200, 4,447 KB in 60 ms"
     },
     {
       "name": "Meta Platforms company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001326801.json",
       "ok": true,
-      "detail": "HTTP 200, 2,745 KB in 22 ms"
+      "detail": "HTTP 200, 2,745 KB in 52 ms"
     },
     {
-      "name": "Petco Health & Wellness Company, Inc. company facts",
-      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001826470.json",
+      "name": "Navan, Inc. company facts",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001639723.json",
       "ok": true,
-      "detail": "HTTP 200, 1,049 KB in 127 ms"
+      "detail": "HTTP 200, 414 KB in 726 ms"
     },
     {
-      "name": "SIFCO INDUSTRIES INC company facts",
-      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000090168.json",
+      "name": "STAR GROUP, L.P. company facts",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001002590.json",
       "ok": true,
-      "detail": "HTTP 200, 3,113 KB in 221 ms"
+      "detail": "HTTP 200, 2,623 KB in 97 ms"
     }
   ],
   "files": [
-    "data.sec.gov_api_xbrl_companyfacts_CIK0000090168.json",
+    "data.sec.gov_api_xbrl_companyfacts_CIK0001002590.json",
     "data.sec.gov_api_xbrl_companyfacts_CIK0001018724.json",
     "data.sec.gov_api_xbrl_companyfacts_CIK0001326801.json",
+    "data.sec.gov_api_xbrl_companyfacts_CIK0001639723.json",
     "data.sec.gov_api_xbrl_companyfacts_CIK0001652044.json",
-    "data.sec.gov_api_xbrl_companyfacts_CIK0001826470.json",
     "data.sec.gov_submissions_CIK0001018724.json",
     "data.sec.gov_submissions_CIK0001326801.json",
     "data.sec.gov_submissions_CIK0001652044.json",
     "efts.sec.gov_search-index_from0.json",
     "efts.sec.gov_search-index_from100.json",
+    "www.sec.gov_Archives_edgar_data_1002590_000117184326007941_0001171843-26-007941-index.htm",
+    "www.sec.gov_Archives_edgar_data_1002590_000117184326007941_exh_991.htm",
+    "www.sec.gov_Archives_edgar_data_1002590_000117184326007941_index.json",
     "www.sec.gov_Archives_edgar_data_1018724_000101872426000038_amzn-20260930xex991.htm",
     "www.sec.gov_Archives_edgar_data_1018724_000101872426000038_index.json",
+    "www.sec.gov_Archives_edgar_data_1639723_000162828026077939_exhibit991-q327earningspre.htm",
+    "www.sec.gov_Archives_edgar_data_1639723_000162828026077939_index.json",
     "www.sec.gov_Archives_edgar_data_1652044_000165204426000080_googexhibit991q32026.htm",
-    "www.sec.gov_Archives_edgar_data_1652044_000165204426000080_index.json",
-    "www.sec.gov_Archives_edgar_data_1826470_000119312526491021_index.json",
-    "www.sec.gov_Archives_edgar_data_1826470_000119312526491021_woof-ex99_1.htm",
-    "www.sec.gov_Archives_edgar_data_90168_000162828026078034_ex991sif009302026pressrele.htm",
-    "www.sec.gov_Archives_edgar_data_90168_000162828026078034_index.json"
+    "www.sec.gov_Archives_edgar_data_1652044_000165204426000080_index.json"
   ]
 }
