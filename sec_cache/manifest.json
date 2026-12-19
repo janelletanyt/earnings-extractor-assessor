@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-19T08:20:24+08:00",
+  "fetched_at": "2026-12-19T08:53:20+08:00",
   "fetched_by": "the GitHub fetch",
   "offline": false,
   "radar_window": {
@@ -16,115 +16,115 @@
       "name": "Earnings radar, page 1",
       "url": "https://efts.sec.gov/LATEST/search-index?q=%22Results%20of%20Operations%20and%20Financial%20Condition%22&forms=8-K&dateRange=custom&startdt=2026-12-04&enddt=2026-12-18",
       "ok": true,
-      "detail": "HTTP 200, 59 KB in 942 ms"
+      "detail": "HTTP 200, 59 KB in 255 ms"
     },
     {
       "name": "Earnings radar, page 2",
       "url": "https://efts.sec.gov/LATEST/search-index?q=%22Results%20of%20Operations%20and%20Financial%20Condition%22&forms=8-K&dateRange=custom&startdt=2026-12-04&enddt=2026-12-18&from=100",
       "ok": true,
-      "detail": "HTTP 200, 44 KB in 638 ms"
+      "detail": "HTTP 200, 44 KB in 257 ms"
     },
     {
       "name": "Alphabet filings list",
       "url": "https://data.sec.gov/submissions/CIK0001652044.json",
       "ok": true,
-      "detail": "HTTP 200, 148 KB in 115 ms"
+      "detail": "HTTP 200, 148 KB in 149 ms"
     },
     {
       "name": "Alphabet filing index",
       "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000080/index.json",
       "ok": true,
-      "detail": "HTTP 200, 1 KB in 179 ms"
+      "detail": "HTTP 200, 1 KB in 165 ms"
     },
     {
       "name": "Alphabet press release",
       "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000080/googexhibit991q32026.htm",
       "ok": true,
-      "detail": "HTTP 200, 361 KB in 137 ms"
+      "detail": "HTTP 200, 361 KB in 202 ms"
     },
     {
       "name": "Amazon filings list",
       "url": "https://data.sec.gov/submissions/CIK0001018724.json",
       "ok": true,
-      "detail": "HTTP 200, 156 KB in 79 ms"
+      "detail": "HTTP 200, 156 KB in 78 ms"
     },
     {
       "name": "Amazon filing index",
       "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000038/index.json",
       "ok": true,
-      "detail": "HTTP 200, 2 KB in 132 ms"
+      "detail": "HTTP 200, 2 KB in 134 ms"
     },
     {
       "name": "Amazon press release",
       "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000038/amzn-20260930xex991.htm",
       "ok": true,
-      "detail": "HTTP 200, 657 KB in 110 ms"
+      "detail": "HTTP 200, 657 KB in 445 ms"
     },
     {
       "name": "Meta Platforms filings list",
       "url": "https://data.sec.gov/submissions/CIK0001326801.json",
       "ok": true,
-      "detail": "HTTP 200, 153 KB in 116 ms"
+      "detail": "HTTP 200, 153 KB in 73 ms"
     },
     {
       "name": "PHOTRONICS INC filing index",
       "url": "https://www.sec.gov/Archives/edgar/data/810136/000114036126047453/index.json",
       "ok": true,
-      "detail": "HTTP 200, 4 KB in 98 ms"
+      "detail": "HTTP 200, 4 KB in 389 ms"
     },
     {
       "name": "PHOTRONICS INC press release",
       "url": "https://www.sec.gov/Archives/edgar/data/810136/000114036126047453/ef20087395_ex99-1.htm",
       "ok": true,
-      "detail": "HTTP 200, 193 KB in 112 ms"
+      "detail": "HTTP 200, 193 KB in 93 ms"
     },
     {
       "name": "VAIL RESORTS INC filing index",
       "url": "https://www.sec.gov/Archives/edgar/data/812011/000081201126000180/index.json",
       "ok": true,
-      "detail": "HTTP 200, 1 KB in 155 ms"
+      "detail": "HTTP 200, 1 KB in 211 ms"
     },
     {
       "name": "VAIL RESORTS INC filing index page",
       "url": "https://www.sec.gov/Archives/edgar/data/812011/000081201126000180/0000812011-26-000180-index.htm",
       "ok": true,
-      "detail": "HTTP 200, 10 KB in 129 ms"
+      "detail": "HTTP 200, 10 KB in 290 ms"
     },
     {
       "name": "VAIL RESORTS INC press release",
       "url": "https://www.sec.gov/Archives/edgar/data/812011/000081201126000180/a20261031pressrelease.htm",
       "ok": true,
-      "detail": "HTTP 200, 275 KB in 204 ms"
+      "detail": "HTTP 200, 275 KB in 134 ms"
     },
     {
       "name": "Alphabet company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001652044.json",
       "ok": true,
-      "detail": "HTTP 200, 3,175 KB in 122 ms"
+      "detail": "HTTP 200, 3,175 KB in 124 ms"
     },
     {
       "name": "Amazon company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001018724.json",
       "ok": true,
-      "detail": "HTTP 200, 4,447 KB in 235 ms"
+      "detail": "HTTP 200, 4,447 KB in 190 ms"
     },
     {
       "name": "Meta Platforms company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001326801.json",
       "ok": true,
-      "detail": "HTTP 200, 2,745 KB in 197 ms"
+      "detail": "HTTP 200, 2,745 KB in 176 ms"
     },
     {
       "name": "PHOTRONICS INC company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000810136.json",
       "ok": true,
-      "detail": "HTTP 200, 3,230 KB in 936 ms"
+      "detail": "HTTP 200, 3,230 KB in 133 ms"
     },
     {
       "name": "VAIL RESORTS INC company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000812011.json",
       "ok": true,
-      "detail": "HTTP 200, 3,746 KB in 9103 ms"
+      "detail": "HTTP 200, 3,746 KB in 556 ms"
     }
   ],
   "files": [
