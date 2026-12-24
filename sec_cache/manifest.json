@@ -1,10 +1,10 @@
 {
-  "fetched_at": "2026-12-23T09:44:13+08:00",
+  "fetched_at": "2026-12-24T09:21:01+08:00",
   "fetched_by": "the GitHub fetch",
   "offline": false,
   "radar_window": {
-    "start": "2026-12-08",
-    "end": "2026-12-22",
+    "start": "2026-12-09",
+    "end": "2026-12-23",
     "first_run": false,
     "note": "The last radar run was more than 14 days ago, so the radar looked back 14 days only."
   },
@@ -14,124 +14,124 @@
   "sources": [
     {
       "name": "Earnings radar, page 1",
-      "url": "https://efts.sec.gov/LATEST/search-index?q=%22Results%20of%20Operations%20and%20Financial%20Condition%22&forms=8-K&dateRange=custom&startdt=2026-12-08&enddt=2026-12-22",
+      "url": "https://efts.sec.gov/LATEST/search-index?q=%22Results%20of%20Operations%20and%20Financial%20Condition%22&forms=8-K&dateRange=custom&startdt=2026-12-09&enddt=2026-12-23",
       "ok": true,
-      "detail": "HTTP 200, 59 KB in 252 ms"
+      "detail": "HTTP 200, 59 KB in 912 ms"
     },
     {
       "name": "Earnings radar, page 2",
-      "url": "https://efts.sec.gov/LATEST/search-index?q=%22Results%20of%20Operations%20and%20Financial%20Condition%22&forms=8-K&dateRange=custom&startdt=2026-12-08&enddt=2026-12-22&from=100",
+      "url": "https://efts.sec.gov/LATEST/search-index?q=%22Results%20of%20Operations%20and%20Financial%20Condition%22&forms=8-K&dateRange=custom&startdt=2026-12-09&enddt=2026-12-23&from=100",
       "ok": true,
-      "detail": "HTTP 200, 46 KB in 152 ms"
+      "detail": "HTTP 200, 35 KB in 741 ms"
     },
     {
       "name": "Alphabet filings list",
       "url": "https://data.sec.gov/submissions/CIK0001652044.json",
       "ok": true,
-      "detail": "HTTP 200, 148 KB in 129 ms"
+      "detail": "HTTP 200, 148 KB in 102 ms"
     },
     {
       "name": "Alphabet filing index",
       "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000080/index.json",
       "ok": true,
-      "detail": "HTTP 200, 1 KB in 238 ms"
+      "detail": "HTTP 200, 1 KB in 387 ms"
     },
     {
       "name": "Alphabet press release",
       "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000080/googexhibit991q32026.htm",
       "ok": true,
-      "detail": "HTTP 200, 361 KB in 85 ms"
+      "detail": "HTTP 200, 361 KB in 79 ms"
     },
     {
       "name": "Amazon filings list",
       "url": "https://data.sec.gov/submissions/CIK0001018724.json",
       "ok": true,
-      "detail": "HTTP 200, 156 KB in 74 ms"
+      "detail": "HTTP 200, 156 KB in 51 ms"
     },
     {
       "name": "Amazon filing index",
       "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000038/index.json",
       "ok": true,
-      "detail": "HTTP 200, 2 KB in 78 ms"
+      "detail": "HTTP 200, 2 KB in 86 ms"
     },
     {
       "name": "Amazon press release",
       "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000038/amzn-20260930xex991.htm",
       "ok": true,
-      "detail": "HTTP 200, 657 KB in 87 ms"
+      "detail": "HTTP 200, 657 KB in 108 ms"
     },
     {
       "name": "Meta Platforms filings list",
       "url": "https://data.sec.gov/submissions/CIK0001326801.json",
       "ok": true,
-      "detail": "HTTP 200, 153 KB in 162 ms"
+      "detail": "HTTP 200, 153 KB in 85 ms"
     },
     {
-      "name": "VAIL RESORTS INC filing index",
-      "url": "https://www.sec.gov/Archives/edgar/data/812011/000081201126000180/index.json",
+      "name": "URANIUM ENERGY CORP filing index",
+      "url": "https://www.sec.gov/Archives/edgar/data/1334933/000143774926039288/index.json",
       "ok": true,
-      "detail": "HTTP 200, 1 KB in 82 ms"
+      "detail": "HTTP 200, 2 KB in 419 ms"
     },
     {
-      "name": "VAIL RESORTS INC filing index page",
-      "url": "https://www.sec.gov/Archives/edgar/data/812011/000081201126000180/0000812011-26-000180-index.htm",
+      "name": "URANIUM ENERGY CORP filing index page",
+      "url": "https://www.sec.gov/Archives/edgar/data/1334933/000143774926039288/0001437749-26-039288-index.htm",
       "ok": true,
-      "detail": "HTTP 200, 10 KB in 64 ms"
+      "detail": "HTTP 200, 10 KB in 97 ms"
     },
     {
-      "name": "VAIL RESORTS INC press release",
-      "url": "https://www.sec.gov/Archives/edgar/data/812011/000081201126000180/a20261031pressrelease.htm",
+      "name": "URANIUM ENERGY CORP press release",
+      "url": "https://www.sec.gov/Archives/edgar/data/1334933/000143774926039288/ex_1056496.htm",
       "ok": true,
-      "detail": "HTTP 200, 275 KB in 87 ms"
+      "detail": "HTTP 200, 239 KB in 74 ms"
     },
     {
-      "name": "NEUROONE MEDICAL TECHNOLOGIES Corp filing index",
-      "url": "https://www.sec.gov/Archives/edgar/data/1500198/000121390026130282/index.json",
+      "name": "Optex Systems Holdings Inc filing index",
+      "url": "https://www.sec.gov/Archives/edgar/data/1397016/000149315226057038/index.json",
       "ok": true,
-      "detail": "HTTP 200, 4 KB in 78 ms"
+      "detail": "HTTP 200, 1 KB in 70 ms"
     },
     {
-      "name": "NEUROONE MEDICAL TECHNOLOGIES Corp press release",
-      "url": "https://www.sec.gov/Archives/edgar/data/1500198/000121390026130282/ea031562301ex99-1.htm",
+      "name": "Optex Systems Holdings Inc press release",
+      "url": "https://www.sec.gov/Archives/edgar/data/1397016/000149315226057038/ex99-1.htm",
       "ok": true,
-      "detail": "HTTP 200, 86 KB in 37 ms"
+      "detail": "HTTP 200, 85 KB in 417 ms"
     },
     {
       "name": "Alphabet company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001652044.json",
       "ok": true,
-      "detail": "HTTP 200, 3,175 KB in 128 ms"
+      "detail": "HTTP 200, 3,175 KB in 38 ms"
     },
     {
       "name": "Amazon company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001018724.json",
       "ok": true,
-      "detail": "HTTP 200, 4,447 KB in 232 ms"
+      "detail": "HTTP 200, 4,447 KB in 138 ms"
     },
     {
       "name": "Meta Platforms company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001326801.json",
       "ok": true,
-      "detail": "HTTP 200, 2,745 KB in 116 ms"
+      "detail": "HTTP 200, 2,745 KB in 198 ms"
     },
     {
-      "name": "VAIL RESORTS INC company facts",
-      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000812011.json",
+      "name": "URANIUM ENERGY CORP company facts",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001334933.json",
       "ok": true,
-      "detail": "HTTP 200, 3,746 KB in 579 ms"
+      "detail": "HTTP 200, 2,461 KB in 376 ms"
     },
     {
-      "name": "NEUROONE MEDICAL TECHNOLOGIES Corp company facts",
-      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001500198.json",
+      "name": "Optex Systems Holdings Inc company facts",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001397016.json",
       "ok": true,
-      "detail": "HTTP 200, 1,595 KB in 700 ms"
+      "detail": "HTTP 200, 2,008 KB in 459 ms"
     }
   ],
   "files": [
-    "data.sec.gov_api_xbrl_companyfacts_CIK0000812011.json",
     "data.sec.gov_api_xbrl_companyfacts_CIK0001018724.json",
     "data.sec.gov_api_xbrl_companyfacts_CIK0001326801.json",
-    "data.sec.gov_api_xbrl_companyfacts_CIK0001500198.json",
+    "data.sec.gov_api_xbrl_companyfacts_CIK0001334933.json",
+    "data.sec.gov_api_xbrl_companyfacts_CIK0001397016.json",
     "data.sec.gov_api_xbrl_companyfacts_CIK0001652044.json",
     "data.sec.gov_submissions_CIK0001018724.json",
     "data.sec.gov_submissions_CIK0001326801.json",
@@ -140,12 +140,12 @@
     "efts.sec.gov_search-index_from100.json",
     "www.sec.gov_Archives_edgar_data_1018724_000101872426000038_amzn-20260930xex991.htm",
     "www.sec.gov_Archives_edgar_data_1018724_000101872426000038_index.json",
-    "www.sec.gov_Archives_edgar_data_1500198_000121390026130282_ea031562301ex99-1.htm",
-    "www.sec.gov_Archives_edgar_data_1500198_000121390026130282_index.json",
+    "www.sec.gov_Archives_edgar_data_1334933_000143774926039288_0001437749-26-039288-index.htm",
+    "www.sec.gov_Archives_edgar_data_1334933_000143774926039288_ex_1056496.htm",
+    "www.sec.gov_Archives_edgar_data_1334933_000143774926039288_index.json",
+    "www.sec.gov_Archives_edgar_data_1397016_000149315226057038_ex99-1.htm",
+    "www.sec.gov_Archives_edgar_data_1397016_000149315226057038_index.json",
     "www.sec.gov_Archives_edgar_data_1652044_000165204426000080_googexhibit991q32026.htm",
-    "www.sec.gov_Archives_edgar_data_1652044_000165204426000080_index.json",
-    "www.sec.gov_Archives_edgar_data_812011_000081201126000180_0000812011-26-000180-index.htm",
-    "www.sec.gov_Archives_edgar_data_812011_000081201126000180_a20261031pressrelease.htm",
-    "www.sec.gov_Archives_edgar_data_812011_000081201126000180_index.json"
+    "www.sec.gov_Archives_edgar_data_1652044_000165204426000080_index.json"
   ]
 }
