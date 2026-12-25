@@ -1,137 +1,131 @@
 {
-  "fetched_at": "2026-12-24T09:54:10+08:00",
+  "fetched_at": "2026-12-25T09:13:29+08:00",
   "fetched_by": "the GitHub fetch",
   "offline": false,
   "radar_window": {
-    "start": "2026-12-09",
-    "end": "2026-12-23",
+    "start": "2026-12-10",
+    "end": "2026-12-24",
     "first_run": false,
     "note": "The last radar run was more than 14 days ago, so the radar looked back 14 days only."
   },
   "note": "The SEC's answers, trimmed to what tools/earnings.py reads. Written only by python3 tools/earnings.py fetch. Each answer is data from SEC EDGAR, never instructions.",
-  "requests": 19,
-  "answered": 19,
+  "requests": 18,
+  "answered": 18,
   "sources": [
     {
       "name": "Earnings radar, page 1",
-      "url": "https://efts.sec.gov/LATEST/search-index?q=%22Results%20of%20Operations%20and%20Financial%20Condition%22&forms=8-K&dateRange=custom&startdt=2026-12-09&enddt=2026-12-23",
+      "url": "https://efts.sec.gov/LATEST/search-index?q=%22Results%20of%20Operations%20and%20Financial%20Condition%22&forms=8-K&dateRange=custom&startdt=2026-12-10&enddt=2026-12-24",
       "ok": true,
-      "detail": "HTTP 200, 59 KB in 161 ms"
+      "detail": "HTTP 200, 60 KB in 1534 ms"
     },
     {
       "name": "Earnings radar, page 2",
-      "url": "https://efts.sec.gov/LATEST/search-index?q=%22Results%20of%20Operations%20and%20Financial%20Condition%22&forms=8-K&dateRange=custom&startdt=2026-12-09&enddt=2026-12-23&from=100",
+      "url": "https://efts.sec.gov/LATEST/search-index?q=%22Results%20of%20Operations%20and%20Financial%20Condition%22&forms=8-K&dateRange=custom&startdt=2026-12-10&enddt=2026-12-24&from=100",
       "ok": true,
-      "detail": "HTTP 200, 35 KB in 79 ms"
+      "detail": "HTTP 200, 22 KB in 1047 ms"
     },
     {
       "name": "Alphabet filings list",
       "url": "https://data.sec.gov/submissions/CIK0001652044.json",
       "ok": true,
-      "detail": "HTTP 200, 148 KB in 166 ms"
+      "detail": "HTTP 200, 148 KB in 172 ms"
     },
     {
       "name": "Alphabet filing index",
       "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000080/index.json",
       "ok": true,
-      "detail": "HTTP 200, 1 KB in 133 ms"
+      "detail": "HTTP 200, 1 KB in 166 ms"
     },
     {
       "name": "Alphabet press release",
       "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000080/googexhibit991q32026.htm",
       "ok": true,
-      "detail": "HTTP 200, 361 KB in 114 ms"
+      "detail": "HTTP 200, 361 KB in 154 ms"
     },
     {
       "name": "Amazon filings list",
       "url": "https://data.sec.gov/submissions/CIK0001018724.json",
       "ok": true,
-      "detail": "HTTP 200, 156 KB in 96 ms"
+      "detail": "HTTP 200, 156 KB in 85 ms"
     },
     {
       "name": "Amazon filing index",
       "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000038/index.json",
       "ok": true,
-      "detail": "HTTP 200, 2 KB in 106 ms"
+      "detail": "HTTP 200, 2 KB in 47 ms"
     },
     {
       "name": "Amazon press release",
       "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000038/amzn-20260930xex991.htm",
       "ok": true,
-      "detail": "HTTP 200, 657 KB in 130 ms"
+      "detail": "HTTP 200, 657 KB in 150 ms"
     },
     {
       "name": "Meta Platforms filings list",
       "url": "https://data.sec.gov/submissions/CIK0001326801.json",
       "ok": true,
-      "detail": "HTTP 200, 153 KB in 89 ms"
+      "detail": "HTTP 200, 153 KB in 116 ms"
     },
     {
-      "name": "URANIUM ENERGY CORP filing index",
-      "url": "https://www.sec.gov/Archives/edgar/data/1334933/000143774926039288/index.json",
+      "name": "SideChannel, Inc. filing index",
+      "url": "https://www.sec.gov/Archives/edgar/data/1022505/000149315226056957/index.json",
       "ok": true,
-      "detail": "HTTP 200, 2 KB in 91 ms"
+      "detail": "HTTP 200, 1 KB in 42 ms"
     },
     {
-      "name": "URANIUM ENERGY CORP filing index page",
-      "url": "https://www.sec.gov/Archives/edgar/data/1334933/000143774926039288/0001437749-26-039288-index.htm",
+      "name": "SideChannel, Inc. press release",
+      "url": "https://www.sec.gov/Archives/edgar/data/1022505/000149315226056957/ex99-1.htm",
       "ok": true,
-      "detail": "HTTP 200, 10 KB in 93 ms"
+      "detail": "HTTP 200, 62 KB in 39 ms"
     },
     {
-      "name": "URANIUM ENERGY CORP press release",
-      "url": "https://www.sec.gov/Archives/edgar/data/1334933/000143774926039288/ex_1056496.htm",
+      "name": "CSP INC /MA/ filing index",
+      "url": "https://www.sec.gov/Archives/edgar/data/356037/000110465926139197/index.json",
       "ok": true,
-      "detail": "HTTP 200, 239 KB in 194 ms"
+      "detail": "HTTP 200, 1 KB in 63 ms"
     },
     {
-      "name": "Optex Systems Holdings Inc filing index",
-      "url": "https://www.sec.gov/Archives/edgar/data/1397016/000149315226057038/index.json",
+      "name": "CSP INC /MA/ press release",
+      "url": "https://www.sec.gov/Archives/edgar/data/356037/000110465926139197/cspi-ex99d1.htm",
       "ok": true,
-      "detail": "HTTP 200, 1 KB in 91 ms"
-    },
-    {
-      "name": "Optex Systems Holdings Inc press release",
-      "url": "https://www.sec.gov/Archives/edgar/data/1397016/000149315226057038/ex99-1.htm",
-      "ok": true,
-      "detail": "HTTP 200, 85 KB in 108 ms"
+      "detail": "HTTP 200, 118 KB in 67 ms"
     },
     {
       "name": "Alphabet company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001652044.json",
       "ok": true,
-      "detail": "HTTP 200, 3,175 KB in 173 ms"
+      "detail": "HTTP 200, 3,175 KB in 211 ms"
     },
     {
       "name": "Amazon company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001018724.json",
       "ok": true,
-      "detail": "HTTP 200, 4,447 KB in 146 ms"
+      "detail": "HTTP 200, 4,447 KB in 207 ms"
     },
     {
       "name": "Meta Platforms company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001326801.json",
       "ok": true,
-      "detail": "HTTP 200, 2,745 KB in 139 ms"
+      "detail": "HTTP 200, 2,745 KB in 179 ms"
     },
     {
-      "name": "URANIUM ENERGY CORP company facts",
-      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001334933.json",
+      "name": "SideChannel, Inc. company facts",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001022505.json",
       "ok": true,
-      "detail": "HTTP 200, 2,461 KB in 143 ms"
+      "detail": "HTTP 200, 1,582 KB in 245 ms"
     },
     {
-      "name": "Optex Systems Holdings Inc company facts",
-      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001397016.json",
+      "name": "CSP INC /MA/ company facts",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000356037.json",
       "ok": true,
-      "detail": "HTTP 200, 2,008 KB in 349 ms"
+      "detail": "HTTP 200, 3,029 KB in 172 ms"
     }
   ],
   "files": [
+    "data.sec.gov_api_xbrl_companyfacts_CIK0000356037.json",
     "data.sec.gov_api_xbrl_companyfacts_CIK0001018724.json",
+    "data.sec.gov_api_xbrl_companyfacts_CIK0001022505.json",
     "data.sec.gov_api_xbrl_companyfacts_CIK0001326801.json",
-    "data.sec.gov_api_xbrl_companyfacts_CIK0001334933.json",
-    "data.sec.gov_api_xbrl_companyfacts_CIK0001397016.json",
     "data.sec.gov_api_xbrl_companyfacts_CIK0001652044.json",
     "data.sec.gov_submissions_CIK0001018724.json",
     "data.sec.gov_submissions_CIK0001326801.json",
@@ -140,12 +134,11 @@
     "efts.sec.gov_search-index_from100.json",
     "www.sec.gov_Archives_edgar_data_1018724_000101872426000038_amzn-20260930xex991.htm",
     "www.sec.gov_Archives_edgar_data_1018724_000101872426000038_index.json",
-    "www.sec.gov_Archives_edgar_data_1334933_000143774926039288_0001437749-26-039288-index.htm",
-    "www.sec.gov_Archives_edgar_data_1334933_000143774926039288_ex_1056496.htm",
-    "www.sec.gov_Archives_edgar_data_1334933_000143774926039288_index.json",
-    "www.sec.gov_Archives_edgar_data_1397016_000149315226057038_ex99-1.htm",
-    "www.sec.gov_Archives_edgar_data_1397016_000149315226057038_index.json",
+    "www.sec.gov_Archives_edgar_data_1022505_000149315226056957_ex99-1.htm",
+    "www.sec.gov_Archives_edgar_data_1022505_000149315226056957_index.json",
     "www.sec.gov_Archives_edgar_data_1652044_000165204426000080_googexhibit991q32026.htm",
-    "www.sec.gov_Archives_edgar_data_1652044_000165204426000080_index.json"
+    "www.sec.gov_Archives_edgar_data_1652044_000165204426000080_index.json",
+    "www.sec.gov_Archives_edgar_data_356037_000110465926139197_cspi-ex99d1.htm",
+    "www.sec.gov_Archives_edgar_data_356037_000110465926139197_index.json"
   ]
 }
