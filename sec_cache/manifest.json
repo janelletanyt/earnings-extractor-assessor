@@ -1,10 +1,10 @@
 {
-  "fetched_at": "2026-12-29T11:58:59+08:00",
+  "fetched_at": "2026-12-30T09:50:20+08:00",
   "fetched_by": "the GitHub fetch",
   "offline": false,
   "radar_window": {
-    "start": "2026-12-14",
-    "end": "2026-12-28",
+    "start": "2026-12-15",
+    "end": "2026-12-29",
     "first_run": false,
     "note": "The last radar run was more than 14 days ago, so the radar looked back 14 days only."
   },
@@ -14,131 +14,131 @@
   "sources": [
     {
       "name": "Earnings radar, page 1",
-      "url": "https://efts.sec.gov/LATEST/search-index?q=%22Results%20of%20Operations%20and%20Financial%20Condition%22&forms=8-K&dateRange=custom&startdt=2026-12-14&enddt=2026-12-28",
+      "url": "https://efts.sec.gov/LATEST/search-index?q=%22Results%20of%20Operations%20and%20Financial%20Condition%22&forms=8-K&dateRange=custom&startdt=2026-12-15&enddt=2026-12-29",
       "ok": true,
-      "detail": "HTTP 200, 61 KB in 133 ms"
-    },
-    {
-      "name": "Earnings radar, page 2",
-      "url": "https://efts.sec.gov/LATEST/search-index?q=%22Results%20of%20Operations%20and%20Financial%20Condition%22&forms=8-K&dateRange=custom&startdt=2026-12-14&enddt=2026-12-28&from=100",
-      "ok": true,
-      "detail": "HTTP 200, 6 KB in 59 ms"
+      "detail": "HTTP 200, 56 KB in 234 ms"
     },
     {
       "name": "Alphabet filings list",
       "url": "https://data.sec.gov/submissions/CIK0001652044.json",
       "ok": true,
-      "detail": "HTTP 200, 148 KB in 38 ms"
+      "detail": "HTTP 200, 148 KB in 214 ms"
     },
     {
       "name": "Alphabet filing index",
       "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000080/index.json",
       "ok": true,
-      "detail": "HTTP 200, 1 KB in 115 ms"
+      "detail": "HTTP 200, 1 KB in 105 ms"
     },
     {
       "name": "Alphabet press release",
       "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000080/googexhibit991q32026.htm",
       "ok": true,
-      "detail": "HTTP 200, 361 KB in 105 ms"
+      "detail": "HTTP 200, 361 KB in 146 ms"
     },
     {
       "name": "Amazon filings list",
       "url": "https://data.sec.gov/submissions/CIK0001018724.json",
       "ok": true,
-      "detail": "HTTP 200, 156 KB in 14 ms"
+      "detail": "HTTP 200, 156 KB in 183 ms"
     },
     {
       "name": "Amazon filing index",
       "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000038/index.json",
       "ok": true,
-      "detail": "HTTP 200, 2 KB in 101 ms"
+      "detail": "HTTP 200, 2 KB in 78 ms"
     },
     {
       "name": "Amazon press release",
       "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000038/amzn-20260930xex991.htm",
       "ok": true,
-      "detail": "HTTP 200, 657 KB in 123 ms"
+      "detail": "HTTP 200, 657 KB in 183 ms"
     },
     {
       "name": "Meta Platforms filings list",
       "url": "https://data.sec.gov/submissions/CIK0001326801.json",
       "ok": true,
-      "detail": "HTTP 200, 153 KB in 32 ms"
+      "detail": "HTTP 200, 153 KB in 183 ms"
     },
     {
-      "name": "PURE BIOSCIENCE, INC. filing index",
-      "url": "https://www.sec.gov/Archives/edgar/data/1006028/000149315226056663/index.json",
+      "name": "HEICO CORP filing index",
+      "url": "https://www.sec.gov/Archives/edgar/data/46619/000004661926000023/index.json",
       "ok": true,
-      "detail": "HTTP 200, 1 KB in 182 ms"
+      "detail": "HTTP 200, 2 KB in 103 ms"
     },
     {
-      "name": "PURE BIOSCIENCE, INC. press release",
-      "url": "https://www.sec.gov/Archives/edgar/data/1006028/000149315226056663/ex99-1.htm",
+      "name": "HEICO CORP press release",
+      "url": "https://www.sec.gov/Archives/edgar/data/46619/000004661926000023/a10312026ex991earningsrele.htm",
       "ok": true,
-      "detail": "HTTP 200, 42 KB in 116 ms"
+      "detail": "HTTP 200, 211 KB in 99 ms"
     },
     {
-      "name": "BARNWELL INDUSTRIES INC filing index",
-      "url": "https://www.sec.gov/Archives/edgar/data/10048/000114036126048643/index.json",
+      "name": "Mission Produce, Inc. filing index",
+      "url": "https://www.sec.gov/Archives/edgar/data/1802974/000180297426000053/index.json",
       "ok": true,
-      "detail": "HTTP 200, 1 KB in 96 ms"
+      "detail": "HTTP 200, 4 KB in 167 ms"
     },
     {
-      "name": "BARNWELL INDUSTRIES INC press release",
-      "url": "https://www.sec.gov/Archives/edgar/data/10048/000114036126048643/ef20087890_ex99-1.htm",
+      "name": "Mission Produce, Inc. filing index page",
+      "url": "https://www.sec.gov/Archives/edgar/data/1802974/000180297426000053/0001802974-26-000053-index.htm",
       "ok": true,
-      "detail": "HTTP 200, 116 KB in 91 ms"
+      "detail": "HTTP 200, 18 KB in 111 ms"
+    },
+    {
+      "name": "Mission Produce, Inc. press release",
+      "url": "https://www.sec.gov/Archives/edgar/data/1802974/000180297426000053/exh991avoq42026earningsrel.htm",
+      "ok": true,
+      "detail": "HTTP 200, 559 KB in 94 ms"
     },
     {
       "name": "Alphabet company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001652044.json",
       "ok": true,
-      "detail": "HTTP 200, 3,175 KB in 22 ms"
+      "detail": "HTTP 200, 3,175 KB in 266 ms"
     },
     {
       "name": "Amazon company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001018724.json",
       "ok": true,
-      "detail": "HTTP 200, 4,447 KB in 20 ms"
+      "detail": "HTTP 200, 4,447 KB in 334 ms"
     },
     {
       "name": "Meta Platforms company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001326801.json",
       "ok": true,
-      "detail": "HTTP 200, 2,745 KB in 71 ms"
+      "detail": "HTTP 200, 2,745 KB in 242 ms"
     },
     {
-      "name": "PURE BIOSCIENCE, INC. company facts",
-      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001006028.json",
+      "name": "HEICO CORP company facts",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000046619.json",
       "ok": true,
-      "detail": "HTTP 200, 1,594 KB in 462 ms"
+      "detail": "HTTP 200, 3,763 KB in 311 ms"
     },
     {
-      "name": "BARNWELL INDUSTRIES INC company facts",
-      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000010048.json",
+      "name": "Mission Produce, Inc. company facts",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001802974.json",
       "ok": true,
-      "detail": "HTTP 200, 2,894 KB in 125 ms"
+      "detail": "HTTP 200, 1,268 KB in 274 ms"
     }
   ],
   "files": [
-    "data.sec.gov_api_xbrl_companyfacts_CIK0000010048.json",
-    "data.sec.gov_api_xbrl_companyfacts_CIK0001006028.json",
+    "data.sec.gov_api_xbrl_companyfacts_CIK0000046619.json",
     "data.sec.gov_api_xbrl_companyfacts_CIK0001018724.json",
     "data.sec.gov_api_xbrl_companyfacts_CIK0001326801.json",
     "data.sec.gov_api_xbrl_companyfacts_CIK0001652044.json",
+    "data.sec.gov_api_xbrl_companyfacts_CIK0001802974.json",
     "data.sec.gov_submissions_CIK0001018724.json",
     "data.sec.gov_submissions_CIK0001326801.json",
     "data.sec.gov_submissions_CIK0001652044.json",
     "efts.sec.gov_search-index_from0.json",
-    "efts.sec.gov_search-index_from100.json",
-    "www.sec.gov_Archives_edgar_data_10048_000114036126048643_ef20087890_ex99-1.htm",
-    "www.sec.gov_Archives_edgar_data_10048_000114036126048643_index.json",
-    "www.sec.gov_Archives_edgar_data_1006028_000149315226056663_ex99-1.htm",
-    "www.sec.gov_Archives_edgar_data_1006028_000149315226056663_index.json",
     "www.sec.gov_Archives_edgar_data_1018724_000101872426000038_amzn-20260930xex991.htm",
     "www.sec.gov_Archives_edgar_data_1018724_000101872426000038_index.json",
     "www.sec.gov_Archives_edgar_data_1652044_000165204426000080_googexhibit991q32026.htm",
-    "www.sec.gov_Archives_edgar_data_1652044_000165204426000080_index.json"
+    "www.sec.gov_Archives_edgar_data_1652044_000165204426000080_index.json",
+    "www.sec.gov_Archives_edgar_data_1802974_000180297426000053_0001802974-26-000053-index.htm",
+    "www.sec.gov_Archives_edgar_data_1802974_000180297426000053_exh991avoq42026earningsrel.htm",
+    "www.sec.gov_Archives_edgar_data_1802974_000180297426000053_index.json",
+    "www.sec.gov_Archives_edgar_data_46619_000004661926000023_a10312026ex991earningsrele.htm",
+    "www.sec.gov_Archives_edgar_data_46619_000004661926000023_index.json"
   ]
 }
