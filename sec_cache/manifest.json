@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2027-01-02T09:55:27+08:00",
+  "fetched_at": "2027-01-02T10:12:26+08:00",
   "fetched_by": "the GitHub fetch",
   "offline": false,
   "radar_window": {
@@ -16,103 +16,103 @@
       "name": "Earnings radar, page 1",
       "url": "https://efts.sec.gov/LATEST/search-index?q=%22Results%20of%20Operations%20and%20Financial%20Condition%22&forms=8-K&dateRange=custom&startdt=2026-12-18&enddt=2027-01-01",
       "ok": true,
-      "detail": "HTTP 200, 30 KB in 157 ms"
+      "detail": "HTTP 200, 30 KB in 261 ms"
     },
     {
       "name": "Alphabet filings list",
       "url": "https://data.sec.gov/submissions/CIK0001652044.json",
       "ok": true,
-      "detail": "HTTP 200, 148 KB in 65 ms"
+      "detail": "HTTP 200, 148 KB in 138 ms"
     },
     {
       "name": "Alphabet filing index",
       "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000080/index.json",
       "ok": true,
-      "detail": "HTTP 200, 1 KB in 75 ms"
+      "detail": "HTTP 200, 1 KB in 133 ms"
     },
     {
       "name": "Alphabet press release",
       "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000080/googexhibit991q32026.htm",
       "ok": true,
-      "detail": "HTTP 200, 361 KB in 61 ms"
+      "detail": "HTTP 200, 361 KB in 187 ms"
     },
     {
       "name": "Amazon filings list",
       "url": "https://data.sec.gov/submissions/CIK0001018724.json",
       "ok": true,
-      "detail": "HTTP 200, 156 KB in 43 ms"
+      "detail": "HTTP 200, 156 KB in 179 ms"
     },
     {
       "name": "Amazon filing index",
       "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000038/index.json",
       "ok": true,
-      "detail": "HTTP 200, 2 KB in 55 ms"
+      "detail": "HTTP 200, 2 KB in 121 ms"
     },
     {
       "name": "Amazon press release",
       "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000038/amzn-20260930xex991.htm",
       "ok": true,
-      "detail": "HTTP 200, 657 KB in 67 ms"
+      "detail": "HTTP 200, 657 KB in 268 ms"
     },
     {
       "name": "Meta Platforms filings list",
       "url": "https://data.sec.gov/submissions/CIK0001326801.json",
       "ok": true,
-      "detail": "HTTP 200, 153 KB in 41 ms"
+      "detail": "HTTP 200, 153 KB in 199 ms"
     },
     {
       "name": "Werewolf Therapeutics, Inc. filing index",
       "url": "https://www.sec.gov/Archives/edgar/data/1785530/000119312526513492/index.json",
       "ok": true,
-      "detail": "HTTP 200, 7 KB in 68 ms"
+      "detail": "HTTP 200, 7 KB in 74 ms"
     },
     {
       "name": "Werewolf Therapeutics, Inc. press release",
       "url": "https://www.sec.gov/Archives/edgar/data/1785530/000119312526513492/d215333dex991.htm",
       "ok": true,
-      "detail": "HTTP 200, 21 KB in 64 ms"
+      "detail": "HTTP 200, 21 KB in 123 ms"
     },
     {
       "name": "CSP INC /MA/ filing index",
       "url": "https://www.sec.gov/Archives/edgar/data/356037/000110465926139197/index.json",
       "ok": true,
-      "detail": "HTTP 200, 1 KB in 213 ms"
+      "detail": "HTTP 200, 1 KB in 644 ms"
     },
     {
       "name": "CSP INC /MA/ press release",
       "url": "https://www.sec.gov/Archives/edgar/data/356037/000110465926139197/cspi-ex99d1.htm",
       "ok": true,
-      "detail": "HTTP 200, 118 KB in 68 ms"
+      "detail": "HTTP 200, 118 KB in 335 ms"
     },
     {
       "name": "Alphabet company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001652044.json",
       "ok": true,
-      "detail": "HTTP 200, 3,175 KB in 89 ms"
+      "detail": "HTTP 200, 3,175 KB in 200 ms"
     },
     {
       "name": "Amazon company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001018724.json",
       "ok": true,
-      "detail": "HTTP 200, 4,447 KB in 116 ms"
+      "detail": "HTTP 200, 4,447 KB in 252 ms"
     },
     {
       "name": "Meta Platforms company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001326801.json",
       "ok": true,
-      "detail": "HTTP 200, 2,745 KB in 78 ms"
+      "detail": "HTTP 200, 2,745 KB in 192 ms"
     },
     {
       "name": "Werewolf Therapeutics, Inc. company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001785530.json",
       "ok": true,
-      "detail": "HTTP 200, 1,001 KB in 185 ms"
+      "detail": "HTTP 200, 1,001 KB in 459 ms"
     },
     {
       "name": "CSP INC /MA/ company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000356037.json",
       "ok": true,
-      "detail": "HTTP 200, 3,031 KB in 218 ms"
+      "detail": "HTTP 200, 3,031 KB in 279 ms"
     }
   ],
   "files": [
